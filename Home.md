@@ -10,7 +10,17 @@ Introduction
 
 [[Extension:DynamicPageList (Wikimedia)]]
 
-[[https://github.com/avinash010/Hackathon_Django/wiki/|#Game]]
+[[https://github.com/avinash010/Hackathon_Django/wiki/#Categories|Categories]]
+
+jskdbfadskjas
+
+asgadsg
+asdg
+sadg
+asdg
+asdfg
+ads
+Categories
 
 
 
