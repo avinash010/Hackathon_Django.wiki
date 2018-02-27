@@ -10,7 +10,7 @@ Introduction
 
 [[Extension:DynamicPageList (Wikimedia)]]
 
-[[https://github.com/avinash010/Hackathon_Django/wiki/Home/|Hi]]
+[[https://github.com/avinash010/Hackathon_Django/wiki/|Hi]]
 
 
 
